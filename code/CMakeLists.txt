@@ -156,6 +156,7 @@ SET(KASTLE2_COMMON_SOURCES
     ${SRC}/common/dsp/effects/SoftClipper.cpp
     ${SRC}/common/dsp/effects/StereoDelay.cpp
     ${SRC}/common/dsp/effects/CorrectingTrackAndHold.cpp
+    ${SRC}/common/dsp/effects/OctaveTanh.cpp
     ${SRC}/common/dsp/control/BeatDetector.cpp
     ${SRC}/usb_descriptors.c
     ${LIBRARIES}/I2S.cpp
